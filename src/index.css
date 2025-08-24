@@ -1,0 +1,89 @@
+/* src/index.css */
+body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Roboto",
+        "Oxygen", "Ubuntu", "Cantarell", "Fira Sans", "Droid Sans",
+        "Helvetica Neue", sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background-color: #f3f4f6;
+    padding: 2rem;
+}
+
+.app-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+
+.cv-builder-container {
+    max-width: 960px;
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1),
+        0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    border-radius: 0.5rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    transition: all 0.3s ease-in-out;
+}
+
+/* Styles for preview mode */
+.cv-builder-container.preview-mode {
+    padding: 4rem; /* Add more padding for a cleaner look */
+    box-shadow: none; /* Remove box shadow in preview mode */
+    border-radius: 0;
+}
+
+.main-title {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: #1f2937;
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.button-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.cv-button {
+    padding: 0.75rem 1.5rem;
+    border-radius: 9999px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: all 0.2s ease-in-out;
+}
+
+.cv-button.primary {
+    background-color: #6366f1;
+    color: #ffffff;
+}
+
+.cv-button.primary:hover {
+    background-color: #4f46e5;
+}
+
+.cv-button:not(.primary) {
+    background-color: #e5e7eb;
+    color: #4b5563;
+}
+
+.cv-button:not(.primary):hover {
+    background-color: #d1d5db;
+}
+
+/* Styles for components when in preview mode */
+.preview-mode .general-info-section,
+.preview-mode .education-section,
+.preview-mode .experience-section {
+    box-shadow: none;
+    border: none;
+    padding: 0;
+}
